@@ -1,0 +1,189 @@
+:root {
+  font-family: "Roboto", sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: dark;
+  color: #fff;
+  background-color: #111111;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #fff;
+  text-decoration: none;
+}
+a:hover {
+  color: #2db2ff;
+}
+
+body {
+  margin: 0;
+  display: block;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #111111;
+  overflow-x: hidden;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+/* Professional Action Buttons */
+.action-icon-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid transparent;
+  outline: none;
+}
+
+.action-icon-btn i {
+  font-size: 14px;
+}
+
+.action-icon-btn.edit {
+  background: rgba(45, 178, 255, 0.1);
+  color: #2db2ff;
+  border-color: rgba(45, 178, 255, 0.2);
+}
+
+.action-icon-btn.edit:hover {
+  background: rgba(45, 178, 255, 0.25);
+  border-color: #2db2ff;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(45, 178, 255, 0.15);
+}
+
+.action-icon-btn.delete {
+  background: rgba(255, 107, 107, 0.1);
+  color: #ff6b6b;
+  border-color: rgba(255, 107, 107, 0.2);
+}
+
+.action-icon-btn.delete:hover {
+  background: rgba(255, 107, 107, 0.25);
+  border-color: #ff6b6b;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(255, 107, 107, 0.15);
+}
+
+.action-icon-btn.warning {
+  background: rgba(255, 171, 0, 0.1);
+  color: #ffab00;
+  border-color: rgba(255, 171, 0, 0.2);
+}
+
+.action-icon-btn.warning:hover {
+  background: rgba(255, 171, 0, 0.25);
+  border-color: #ffab00;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(255, 171, 0, 0.15);
+}
+
+.action-icon-btn.success {
+  background: rgba(0, 230, 118, 0.1);
+  color: #00e676;
+  border-color: rgba(0, 230, 118, 0.2);
+}
+
+.action-icon-btn.success:hover {
+  background: rgba(0, 230, 118, 0.25);
+  border-color: #00e676;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 230, 118, 0.15);
+}
+
+.action-icon-btn:active {
+  transform: translateY(0);
+  filter: brightness(0.9);
+}
+
+/* Modal Action Buttons */
+.modal-btn {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: 1px solid transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.modal-btn.cancel {
+  background: #222;
+  color: #aaa;
+  border-color: #333;
+}
+
+.modal-btn.cancel:hover {
+  background: #2a2a2a;
+  color: #fff;
+  border-color: #444;
+}
+
+.modal-btn.submit {
+  background: #2db2ff;
+  color: #000;
+  border-color: #2db2ff;
+}
+
+.modal-btn.submit:hover {
+  background: #1a9bdb;
+  box-shadow: 0 0 15px rgba(45, 178, 255, 0.4);
+  transform: translateY(-1px);
+}
+
+.modal-btn:active {
+  transform: translateY(0);
+}
